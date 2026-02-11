@@ -1,0 +1,20 @@
+{
+    "name": "md2pdf",
+    "version": "0.1.0",
+    "description": "Convert Markdown files to PDF",
+    "keywords": ["markdown", "pdf", "md2pdf"],
+    "author": "Sam Larsen",
+    "license": "MIT",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "build": "echo \"No build step\"",
+        "test": "echo \"No tests\" && exit 0"
+    },
+    "dependencies": {
+        "highlight.js": "^11.9.0",
+        "markdown-it": "^14.0.0",
+        "puppeteer": "^24.15.0"
+    }
+}
