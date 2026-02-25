@@ -10,32 +10,41 @@ A Node.js tool that converts Markdown files to professionally styled PDF documen
 - Syntax highlighting for code blocks (JSON, JavaScript, Python, and 190+ languages)
 - GitHub-inspired styling
 - Automatic page numbering
-- Timestamped output files
 
 ## Installation
+
+To install dependencies:
 
 ```bash
 npm install
 ```
 
-## Usage
-
-1. Place your Markdown file at `input/INPUT.md`
-2. Run the conversion:
+To make the `md2pdf` command available globally on your system (for development):
 
 ```bash
-npm start
+npm link
 ```
 
-3. Find your PDF in `output/OUTPUT-{timestamp}.pdf`
+Alternatively, you can install it globally from the project directory:
+
+```bash
+npm install -g .
+```
+
+## Usage
+
+Run the command with your markdown file as an argument:
+
+```bash
+md2pdf FILE_NAME.md
+```
+
+The PDF will be generated in the same directory with the same name (e.g., `FILE_NAME.pdf`).
 
 ## Project Structure
 
 ```
 md2pdf/
-├── input/
-│   └── INPUT.md      # Your source Markdown file
-├── output/           # Generated PDFs appear here
 ├── index.js          # Conversion script
 ├── package.json
 ├── README.md
